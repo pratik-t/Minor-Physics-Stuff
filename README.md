@@ -1,1 +1,1 @@
-Some random codes I wrote cause I was bored
+Some random physics codes I wrote
